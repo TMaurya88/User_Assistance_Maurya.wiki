@@ -35,14 +35,14 @@ Following are the system requirement for Factory Monitor:
 * 100 GB RAM or greater
 * Running Intel 3.0 GHz or more.
 
-**Important:** To generate output such as reports and part lists from Factory Monitor, ensure that you have Word and Excel in your system.
+ **Important:** To generate output such as reports and part lists from Factory Monitor, ensure that you have Word and Excel in your system.
 ## Procedure
 To get started with the system, follow these steps:
 1. Install the software that’s on the CD.
 2. Open the software, and do the configuration of the system settings.
 3. Provide users' rights to a variety of different parts of the system.
 
-**Important:** There is a default user which is the System administrator. The passwords for the system have to be eight characters in length or more, and should have some special characters.
+   **Important:** There is a default user which is the System administrator. The passwords for the system have to be eight characters in length or more, and should have some special characters.
 
 4. After that, set up the system to monitor the types of situations or conditions they want to keep track of. For example, tank overfilling and triggering an alarm. Another example is a valve that does not open properly and causes an alarm.
 5. Once users have this in place, figure out the alarms’ intention when it is triggered. It is useful because this instruction helps the people on the plant floor about how to troubleshoot the problem.
