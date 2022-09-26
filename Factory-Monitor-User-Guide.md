@@ -10,6 +10,17 @@
 | Factory Monitor User Guide | 0.1.0 | Tripurari Maurya | 27.09.2022 |
 | - | - | - | - |
 
+# Table of Content
+1. [Chapter 1 Getting Started](#Chapter-1-Getting-Started-)
+
+   1.1 [Introduction](#Introduction-)
+
+   1.2 [Users Specification](#Users-Specification-)
+
+   1.3 [System Requirements](#System-Requirements-)
+
+   1.4 [Procedure](#Procedure-)
+
 # Chapter 1 - Getting Started
 ## Introduction
 Factory Monitor is a software package used by many kinds of companies. It enables users to create systems for monitoring all types of conditions in plants and factories.
