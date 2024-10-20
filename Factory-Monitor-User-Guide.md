@@ -23,29 +23,27 @@
 
 # Chapter 1 - Getting Started
 ## Introduction
-Factory Monitor is a software package used by many kinds of companies. It enables users to create systems for monitoring all types of conditions in plants and factories.
+Factory Monitor is a software package used by various companies to create systems that monitor conditions in plants and factories.
 ## Users Specification
-Users for this software are the Project Engineers and System Integrator.
+The primary users of this software are Project Engineers and System Integrators.
 ## System Requirements
-Following are the system requirement for Factory Monitor: 
-* Windows 7 Professional 
-* Windows XP/2003 or later, Windows Server 2008 (32 bit or 64 bit)
-* Windows 10.
+System Requirements for Factory Monitor: 
+* Windows 7 Professional, Windows XP/2003 or later, Windows Server 2008 (32-bit or 64-bit), or Windows 10
 * Minimum of 100 MB hard drive space
-* 100 GB RAM or greater
-* Running Intel 3.0 GHz or more.
+* 10 GB RAM or more
+* Intel 3.0 GHz processor or faster.
 
- **Important:** To generate output such as reports and part lists from Factory Monitor, ensure that you have Word and Excel in your system.
+ **Important:** To generate reports and part lists in Factory Monitor, ensure that Microsoft Word and Excel are installed on your system.
 ## Procedure
 To get started with the system, follow these steps:
 1. Install the software that’s on the CD.
-2. Open the software, and do the configuration of the system settings.
-3. Provide users' rights to a variety of different parts of the system.
+2. Open the software and configure the system settings.
+3. Assign user rights to various parts of the system.
 
-   **Important:** There is a default user which is the System administrator. The passwords for the system have to be eight characters in length or more, and should have some special characters.
+   **Important:** There is a default user, the System Administrator. The passwords for the system must be at least eight characters in length and should include special characters.
 
-4. After that, set up the system to monitor the types of situations or conditions they want to keep track of. For example, tank overfilling and triggering an alarm. Another example is a valve that does not open properly and causes an alarm.
-5. Once users have this in place, figure out the alarms’ intention when it is triggered. It is useful because this instruction helps the people on the plant floor about how to troubleshoot the problem.
+4. Next, set up the system to monitor the types of situations or conditions you want to track. For example, monitor for tank overfilling, which triggers an alarm, or for a valve that does not open properly, also triggering an alarm.
+5. Once users have this in place, determine the intent of the alarms when they are triggered. This information is useful because it helps personnel on the plant floor troubleshoot problems effectively.
 
 
 
